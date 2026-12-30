@@ -17,7 +17,7 @@ export default () => strona({
 ${zNewsletterem ? `<h2>Newsletter</h2>
 <p>Zbieramy tylko Twój adres e-mail. Wysyłamy na niego informacje o wydarzeniach i nowych firmach w gminie Komprachcice, najwyżej raz na 2 miesiące. Zapis działa dopiero wtedy, gdy potwierdzisz go w mailu.</p>
 <p>Podstawą jest Twoja zgoda (art. 6 ust. 1 lit. a RODO i art. 398 Prawa komunikacji elektronicznej). Możesz ją wycofać w każdej chwili linkiem w każdym mailu. Adres przechowujemy do czasu wypisania się, a informację o zgodzie i jej wycofaniu tak długo, jak wymaga tego wykazanie zgodności z prawem.</p>
-<p>Maile wysyłamy przez MailerLite. Przy zapisie narzędzie rejestruje też datę i adres IP, żeby potwierdzić zgodę.</p>
+<p>Zapisy i wysyłkę obsługuje dla nas MailerLite, które przetwarza dane w naszym imieniu i przechowuje je w Unii Europejskiej (<a href="https://www.mailerlite.com/legal/data-processing-agreement">umowa powierzenia danych</a>). To firma z USA, więc jeśli dane trafią poza Unię, chronią je standardowe klauzule umowne zatwierdzone przez Komisję Europejską. Oprócz adresu e-mail narzędzie może zapisać datę i adres IP zapisu oraz potwierdzenia, a także to, czy mail został otwarty i które linki kliknięto. Korzystamy z tego, żeby wykazać Twoją zgodę i sprawdzić, które informacje są przydatne.</p>
 ` : ""}<h2>Gdy do nas zadzwonisz lub napiszesz</h2>
 <p>Dane, które podasz, wykorzystujemy tylko do obsługi Twojej sprawy, na przykład wpisu firmy (art. 6 ust. 1 lit. b i f RODO).</p>
 <h2>Dane firm i miejsc</h2>

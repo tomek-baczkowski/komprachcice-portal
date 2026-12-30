@@ -39,7 +39,7 @@ Publikacja: GitHub Pages po każdej zmianie w `main` (`.github/workflows/pages.y
 
 ## Przed uruchomieniem
 
-- `newsletter` w `dane/portal.mjs`: adres formularza MailerLite. Bez niego strona pisze „Zapisy ruszą wkrótce”.
+- `newsletter` w `dane/portal.mjs`: adres formularza „Newsletter komprachcice.com” w MailerLite (grupa „Portal Komprachcice.com”, potwierdzenie mailem włączone). Pusta wartość = napis „Zapisy ruszą wkrótce”.
 - Przekierowanie kontakt@komprachcice.com w cyber_Folks. Adres jest już na stronie.
 - DNS domeny komprachcice.com. Subdomeny rowerowy i zoologiczny oraz rekordy poczty zostają bez zmian.
 
