@@ -2,6 +2,8 @@
 import { writeFileSync, rmSync, cpSync, mkdirSync } from "node:fs";
 import { portal, podglad } from "./dane/portal.mjs";
 import glowna from "./strony/glowna.mjs";
+import podstrona from "./strony/podstrona.mjs";
+import { potrzeby } from "./dane/miejsca.mjs";
 import prywatnosc from "./strony/prywatnosc.mjs";
 
 const DIST = "dist";
@@ -10,6 +12,11 @@ cpSync("src", DIST, { recursive: true });
 writeFileSync(`${DIST}/index.html`, glowna());
 mkdirSync(`${DIST}/prywatnosc`);
 writeFileSync(`${DIST}/prywatnosc/index.html`, prywatnosc());
+
+for (const p of potrzeby) {
+  mkdirSync(`${DIST}/${p.id}`);
+  writeFileSync(`${DIST}/${p.id}/index.html`, podstrona(p));
+}
 
 // 404 działa pod dowolnym adresem, więc nie korzysta z plików o ścieżkach względnych.
 writeFileSync(`${DIST}/404.html`, `<!doctype html>
@@ -21,8 +28,7 @@ writeFileSync(`${DIST}/404.html`, `<!doctype html>
 const dzis = new Date().toISOString().slice(0, 10);
 writeFileSync(`${DIST}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>${portal.domena}/</loc><lastmod>${dzis}</lastmod></url>
-  <url><loc>${portal.domena}/prywatnosc/</loc><lastmod>${dzis}</lastmod></url>
+${["", ...potrzeby.map((p) => `${p.id}/`), "prywatnosc/"].map((a) => `  <url><loc>${portal.domena}/${a}</loc><lastmod>${dzis}</lastmod></url>`).join("\n")}
 </urlset>
 `);
 writeFileSync(`${DIST}/robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${portal.domena}/sitemap.xml\n`);

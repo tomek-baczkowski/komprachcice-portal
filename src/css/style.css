@@ -61,7 +61,7 @@ a:hover{text-decoration-thickness:3px}
 .dwa section>div{max-width:560px;display:grid;gap:24px;align-content:start}
 .dwa h2{font-size:clamp(32px,3.6vw,50px)}
 .dla-ciebie{background:var(--zolty)}
-.dla-ciebie a{color:inherit}
+.dla-ciebie a:not(.btn){color:inherit}
 .dla-firmy{background:var(--granat);color:#fff}
 .dla-firmy :focus-visible{outline-color:#fff}
 .dla-ciebie :focus-visible{outline-color:var(--granat)}
@@ -122,8 +122,8 @@ a:hover{text-decoration-thickness:3px}
 @media (min-width:900px){
 .szukaj{grid-template-columns:minmax(280px,360px) 1fr}
 .dwa{grid-template-columns:1fr 1fr}
-.dla-ciebie{padding-left:calc(max(0px,(100vw - 1360px)/2) + clamp(20px,5vw,80px))!important}
-.dla-firmy{padding-left:clamp(40px,5vw,80px)!important}
+.dwa .dla-ciebie{padding-left:calc(max(0px,(100vw - 1360px)/2) + clamp(20px,5vw,80px))!important}
+.dwa .dla-firmy{padding-left:clamp(40px,5vw,80px)!important}
 .trasa-szeroka{grid-template-columns:2.2fr 1fr;align-items:center;gap:40px}
 .oferta{grid-template-columns:minmax(300px,5fr) 7fr}
 .oferta-wstep{position:sticky;top:40px;align-self:start}
@@ -133,3 +133,37 @@ a:hover{text-decoration-thickness:3px}
 .gmina{width:58vw;right:-14vw;top:104px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.wiecej{margin-top:20px}
+.dzial{position:relative;overflow:hidden;background:var(--granat);color:#fff}
+.dzial .wrap{position:relative;display:grid;gap:36px clamp(32px,6vw,96px);align-items:center;padding-top:clamp(48px,6vw,88px);padding-bottom:clamp(48px,6vw,88px)}
+.dzial h1{font-size:clamp(38px,6vw,84px);margin-bottom:24px}
+.dzial .duzy{max-width:34em}
+.dzial .przyciski{margin-top:28px}
+.dzial .btn-obrys:hover{background:#fff;color:var(--granat)}
+.dzial :focus-visible{outline-color:#fff}
+.dzial-gmina{position:absolute;right:-6vw;top:-22%;width:min(900px,70vw);max-width:none}
+.rysunek{width:clamp(130px,24vw,340px)}
+.wpisy{display:grid;gap:clamp(48px,6vw,88px)}
+.wpisy h2{font-size:clamp(28px,3vw,42px);padding-bottom:20px;border-bottom:2px solid var(--granat)}
+.wpis{display:grid;gap:14px clamp(32px,5vw,80px);padding:32px 0}
+.wpis+.wpis{border-top:1px solid var(--linia)}
+.wpis h3{font-size:clamp(23px,2vw,30px)}
+.wpis-opis{display:grid;gap:12px;align-content:start;max-width:40em}
+.wpis-dane .linki{flex-direction:column;align-items:flex-start}
+.godziny{margin-top:8px;font-size:17px}
+.punkty{list-style:disc;padding-left:20px;display:grid;gap:4px 32px}
+.punkty li::marker{color:var(--niebieski)}
+.inne{display:grid;gap:32px}
+.inne .potrzeby{display:flex;flex-wrap:wrap}
+.zapros{padding:clamp(56px,7vw,96px) 0}
+.zapros .wrap{display:grid;gap:24px clamp(32px,6vw,96px)}
+.zapros .duzy{margin-bottom:24px}
+.zapros h2{font-size:clamp(32px,3.6vw,50px)}
+@media (min-width:760px){
+.punkty{grid-template-columns:1fr 1fr}
+.dzial .wrap{grid-template-columns:1fr auto}
+.wpis{grid-template-columns:1fr minmax(260px,340px)}
+.zapros .wrap{grid-template-columns:1fr 1fr}
+}
+.godziny span{white-space:nowrap}

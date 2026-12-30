@@ -1,4 +1,4 @@
-// 1. Wybór potrzeby: bez skryptu widać wszystkie grupy miejsc, ze skryptem jedną wybraną.
+// 1. Wybór działu na stronie głównej: ze skryptem widać jeden wybrany, bez skryptu wszystkie, a przyciski prowadzą na podstrony.
 (function () {
   var blok = document.querySelector("[data-szukaj]");
   if (!blok) return;
@@ -6,15 +6,17 @@
   var grupy = [].slice.call(blok.querySelectorAll(".wyniki > section"));
   function wybierz(id) {
     linki.forEach(function (a) {
-      if (a.hash === "#" + id) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+      if (a.getAttribute("data-dzial") === id) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
     });
     grupy.forEach(function (g) { g.hidden = g.id !== id; });
   }
   linki.forEach(function (a) {
     a.addEventListener("click", function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
       e.preventDefault();
-      wybierz(a.hash.slice(1));
-      try { history.replaceState(null, "", a.hash); } catch (err) {}
+      var id = a.getAttribute("data-dzial");
+      wybierz(id);
+      try { history.replaceState(null, "", "#" + id); } catch (err) {}
     });
   });
   var zAdresu = location.hash.slice(1);

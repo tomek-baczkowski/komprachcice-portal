@@ -6,12 +6,33 @@ Brief i ustalenia: Notion → Komprachcice → Notatki i analizy → „Strona g
 | Plik / folder | Co tam jest |
 |---|---|
 | `dane/portal.mjs` | telefon, właściciel, adres e-mail, adres formularza newslettera |
-| `dane/miejsca.mjs` | firmy i ważne miejsca; tu dopisujesz nowy wpis |
+| `dane/miejsca.mjs` | sześć działów z podstronami oraz firmy i ważne miejsca; tu dopisujesz nowy wpis |
 | `dane/trasy.mjs` | trasy rowerowe; mapki w `src/img/mapy/`, pliki GPX w `src/trasy/` |
 | `dane/oferta.mjs` | cennik dla firm |
-| `strony/glowna.mjs`, `strony/prywatnosc.mjs` | układ i teksty stron |
+| `strony/glowna.mjs`, `strony/podstrona.mjs`, `strony/prywatnosc.mjs` | układ i teksty stron |
+| `lib/czesci.mjs` | zajęcia, karta trasy i linki miejsca, wspólne dla strony głównej i podstron |
 | `lib/layout.mjs` | nagłówek, stopka, dane dla Google |
 | `src/` | wygląd, font Figtree, logo, zdjęcia, skrypt |
+
+## Podstrony
+
+| Adres | Przycisk | Co jest |
+|---|---|---|
+| `/zadbasz-o-zdrowie/` | Zadbasz o zdrowie | apteka, przychodnie, nocna opieka |
+| `/naprawisz/` | Naprawisz | serwis rowerowy |
+| `/kupisz/` | Kupisz | sklep zoologiczny |
+| `/zalatwisz/` | Załatwisz sprawę | urząd, poczta, śmieci, woda, pomoc, policja, autobus, parafie |
+| `/nauczysz-sie/` | Nauczysz się i poczytasz | biblioteka, szkoły, przedszkola, żłobek |
+| `/spedzisz-czas/` | Spędzisz czas | ośrodek kultury, OSiR, zajęcia, trasy rowerowe |
+
+Podstrona powstaje sama z jednego działu w `dane/miejsca.mjs` (`id` to adres).
+
+- **Nowy wpis:** dopisz obiekt w `grupy → miejsca` właściwego działu. Opis pól jest na górze pliku. `glowna: true` pokazuje wpis także na stronie głównej.
+- **Nowy dział:** dodaj obiekt na liście `potrzeby` i rysunek o tym samym `id` w `strony/podstrona.mjs`.
+- **Zajęcia:** `lib/czesci.mjs`. **Trasy:** `dane/trasy.mjs`.
+- Mapa strony (`sitemap.xml`) uzupełnia się sama.
+
+## Budowanie i publikacja
 
 Budowanie: `node build.mjs`, wynik w `dist/`. Podgląd z polem newslettera: `npm run podglad`.
 Publikacja: GitHub Pages po każdej zmianie w `main` (`.github/workflows/pages.yml`), gdy repozytorium jest publiczne.
@@ -19,7 +40,7 @@ Publikacja: GitHub Pages po każdej zmianie w `main` (`.github/workflows/pages.y
 ## Przed uruchomieniem
 
 - `newsletter` w `dane/portal.mjs`: adres formularza MailerLite. Bez niego strona pisze „Zapisy ruszą wkrótce”.
-- `mail` w `dane/portal.mjs`: po założeniu przekierowania w cyber_Folks. Bez niego jest tylko telefon.
+- Przekierowanie kontakt@komprachcice.com w cyber_Folks. Adres jest już na stronie.
 - DNS domeny komprachcice.com. Subdomeny rowerowy i zoologiczny oraz rekordy poczty zostają bez zmian.
 
 Podpis „© autorzy OpenStreetMap” w stopce i na mapkach musi zostać.
