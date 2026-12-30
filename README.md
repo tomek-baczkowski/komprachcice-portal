@@ -18,12 +18,12 @@ Brief i ustalenia: Notion → Komprachcice → Notatki i analizy → „Strona g
 
 | Adres | Przycisk | Co jest |
 |---|---|---|
-| `/zadbasz-o-zdrowie/` | Zadbasz o zdrowie | apteka, przychodnie, nocna opieka |
-| `/naprawisz/` | Naprawisz | serwis rowerowy |
-| `/kupisz/` | Kupisz | sklep zoologiczny |
-| `/zalatwisz/` | Załatwisz sprawę | urząd, poczta, śmieci, woda, pomoc, policja, autobus, parafie |
-| `/nauczysz-sie/` | Nauczysz się i poczytasz | biblioteka, szkoły, przedszkola, żłobek |
-| `/spedzisz-czas/` | Spędzisz czas | ośrodek kultury, OSiR, zajęcia, trasy rowerowe |
+| `/zdrowie/` | Zadbasz o zdrowie | apteka, przychodnie, nocna opieka |
+| `/serwis-i-naprawy/` | Naprawisz | serwis rowerowy |
+| `/sklepy/` | Kupisz | sklep zoologiczny |
+| `/urzad-i-sprawy/` | Załatwisz sprawę | urząd, poczta, śmieci, woda, pomoc, policja, autobus, parafie |
+| `/szkoly-i-przedszkola/` | Nauczysz się i poczytasz | biblioteka, szkoły, przedszkola, żłobek |
+| `/co-robic-w-komprachcicach/` | Spędzisz czas | ośrodek kultury, OSiR, zajęcia, trasy rowerowe |
 
 Podstrona powstaje sama z jednego działu w `dane/miejsca.mjs` (`id` to adres).
 

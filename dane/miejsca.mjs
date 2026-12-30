@@ -1,11 +1,11 @@
 // Sześć działów portalu. Każdy ma swoją podstronę: komprachcice.com/<id>/. Kolejność tutaj = kolejność na stronie.
-// Pola działu: id (adres podstrony), nazwa (na liście), przycisk (na stronie głównej), h1, wstep, opisSeo, grupy (tytuł + miejsca).
+// Pola działu: id (adres podstrony), nazwa (na liście), przycisk (na stronie głównej), h1, tytul (dla Google, gdy inny niż h1), wstep, opisSeo, grupy (tytuł + miejsca).
 // Pola miejsca: nazwa, opis (jedno zdanie), telefon, adres, wies (gdy nie Komprachcice), strona (bez https://),
 //   godziny (lista), wiecej (akapity, tylko na podstronie), lista (punkty, tylko na podstronie),
 //   linki ([tekst, adres]), glowna: true = pokazuje się też na stronie głównej.
 // Dane i źródła: Notion, „Ważne miejsca i firmy w gminie Komprachcice” (odczyt 29.12.2026).
 export const potrzeby = [
-  { id: "zadbasz-o-zdrowie", nazwa: "Zadbasz o zdrowie", przycisk: "Godziny i nocna opieka", h1: "Gdzie zadbasz o zdrowie w Komprachcicach?",
+  { id: "zdrowie", nazwa: "Zadbasz o zdrowie", przycisk: "Godziny i nocna opieka", h1: "Apteka i przychodnie w Komprachcicach",
     wstep: "Apteka i dwie przychodnie są na miejscu. W nocy i w święta najbliższa pomoc jest w Opolu.",
     opisSeo: "Apteka i przychodnie w Komprachcicach: telefony, adresy i godziny. Do tego nocna i świąteczna opieka w Opolu.",
     grupy: [
@@ -21,7 +21,7 @@ export const potrzeby = [
           wiecej: ["Gdy zagrożone jest życie, dzwoń pod 112."], linki: [["Aktualna lista punktów NFZ", "https://www.nfz-opole.pl/dla-pacjenta/nocna-i-swiateczna-pomoc-zdrowotna/"]] },
       ] },
     ] },
-  { id: "naprawisz", nazwa: "Naprawisz", przycisk: "Zobacz, co naprawisz", h1: "Co naprawisz w Komprachcicach?",
+  { id: "serwis-i-naprawy", nazwa: "Naprawisz", przycisk: "Zobacz, co naprawisz", h1: "Serwis i naprawy w Komprachcicach", tytul: "Serwis rowerowy i naprawy w Komprachcicach",
     wstep: "Na początek rower. Kolejne warsztaty będziemy dopisywać.",
     opisSeo: "Co naprawisz w Komprachcicach: serwis rowerowy przy Kościelnej 2, przeglądy, naprawy i rowery elektryczne bez umawiania.",
     grupy: [
@@ -33,7 +33,7 @@ export const potrzeby = [
           linki: [["Cennik napraw", "https://rowerowy.komprachcice.com/cennik/"]] },
       ] },
     ] },
-  { id: "kupisz", nazwa: "Kupisz", przycisk: "Zobacz, co kupisz", h1: "Co kupisz w Komprachcicach?",
+  { id: "sklepy", nazwa: "Kupisz", przycisk: "Zobacz, co kupisz", h1: "Sklepy w Komprachcicach", tytul: "Sklepy w Komprachcicach: sklep zoologiczny",
     wstep: "Na początek zakupy dla zwierząt. Kolejne sklepy będziemy dopisywać.",
     opisSeo: "Co kupisz w Komprachcicach: sklep zoologiczny przy Kościelnej 2, karmy, smycze, legowiska i żwirek z dowozem do około 15 km.",
     grupy: [
@@ -44,7 +44,7 @@ export const potrzeby = [
           lista: ["mokra karma i przysmaki", "smycze i obroże", "legowiska i transportery", "sianko, trociny i żwirek", "karmy i klatki dla gryzoni i ptaków", "pokarmy dla rybek", "zabawki, kosmetyki i szczotki"] },
       ] },
     ] },
-  { id: "zalatwisz", nazwa: "Załatwisz sprawę", przycisk: "Wszystkie sprawy i godziny", h1: "Co załatwisz w Komprachcicach?",
+  { id: "urzad-i-sprawy", nazwa: "Załatwisz sprawę", przycisk: "Wszystkie sprawy i godziny", h1: "Urząd, poczta i wywóz śmieci w Komprachcicach",
     wstep: "Urząd, poczta, śmieci, woda i pomoc. Telefony i godziny w jednym miejscu.",
     opisSeo: "Urząd gminy, poczta, PSZOK, wywóz śmieci, zakład komunalny, pomoc społeczna i prawna w Komprachcicach: telefony i godziny.",
     grupy: [
@@ -71,7 +71,7 @@ export const potrzeby = [
         { nazwa: "Parafie", opis: "Porządek mszy i ogłoszenia znajdziesz na stronach parafii.", linki: [["Komprachcice", "https://parafiakomprachcice.eu/"], ["Ochodze", "https://parafiaochodze.pl/msze-sw/"], ["Wawelno", "https://mariamagdalena-wawelno.pl"]] },
       ] },
     ] },
-  { id: "nauczysz-sie", nazwa: "Nauczysz się i poczytasz", przycisk: "Wszystkie szkoły i przedszkola", h1: "Gdzie się nauczysz i poczytasz?",
+  { id: "szkoly-i-przedszkola", nazwa: "Nauczysz się i poczytasz", przycisk: "Wszystkie szkoły i przedszkola", h1: "Szkoły i przedszkola w gminie Komprachcice", tytul: "Szkoły, przedszkola i biblioteka w gminie Komprachcice",
     wstep: "Biblioteka, cztery szkoły podstawowe, trzy przedszkola i żłobek w całej gminie.",
     opisSeo: "Biblioteka, szkoły podstawowe, przedszkola i żłobek w gminie Komprachcice: adresy, telefony i strony.",
     grupy: [
@@ -93,7 +93,7 @@ export const potrzeby = [
         { nazwa: "Żłobek w Polskiej Nowej Wsi", telefon: "77 413 30 24", adres: "Lipowa 102", wies: "Polska Nowa Wieś", strona: "www.zlobekpnw.szkolnastrona.pl", http: true },
       ] },
     ] },
-  { id: "spedzisz-czas", nazwa: "Spędzisz czas", przycisk: "Zobacz trasy i zajęcia", h1: "Jak spędzisz czas w Komprachcicach?",
+  { id: "co-robic-w-komprachcicach", nazwa: "Spędzisz czas", przycisk: "Zobacz trasy i zajęcia", h1: "Co robić w Komprachcicach?", tytul: "Co robić w Komprachcicach: trasy rowerowe i zajęcia",
     wstep: "Na zajęciach, na hali albo na rowerze. Mamy trzy trasy z mapkami, od krótkiej pętli po wycieczkę na cały dzień.",
     opisSeo: "Trasy rowerowe z mapkami, zajęcia dla dzieci i dorosłych, dom kultury, hala sportowa i Orlik w gminie Komprachcice.",
     grupy: [
