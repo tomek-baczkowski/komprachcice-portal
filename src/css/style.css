@@ -1,0 +1,135 @@
+@font-face{font-family:Figtree;src:url(../fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Figtree;src:url(../fonts/figtree-latin-ext-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+:root{--granat:#14213D;--niebieski:#1F5FA8;--zolty:#F2B632;--jasny:#F4F7FB;--linia:#C9D7E8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--granat);font:400 18px/1.55 Figtree,"Segoe UI",sans-serif}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+h1,h2,h3{text-wrap:balance}
+h1{font-size:clamp(38px,8.2vw,112px);font-weight:700;line-height:1;letter-spacing:-.04em}
+h2{font-size:clamp(32px,4.2vw,56px);font-weight:700;line-height:1.08;letter-spacing:-.03em}
+h3{font-size:24px;font-weight:700;line-height:1.2;letter-spacing:-.01em}
+a{color:var(--niebieski);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--niebieski);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1360px;margin:0 auto;padding-left:clamp(20px,5vw,80px);padding-right:clamp(20px,5vw,80px)}
+.blok{padding-top:clamp(64px,8vw,120px);padding-bottom:clamp(64px,8vw,120px)}
+.jasne{background:var(--jasny)}
+.pomin{position:absolute;left:-999px;background:#fff;padding:12px 20px;z-index:9}
+.pomin:focus{left:12px;top:12px}
+.linki{display:flex;flex-wrap:wrap;gap:0 24px;font-weight:600}
+.linki a{padding:9px 0;overflow-wrap:anywhere}
+.duzy{font-size:clamp(19px,1.6vw,22px);line-height:1.5}
+.uwaga{font-size:16px;margin-top:32px;max-width:75ch}
+.przyciski{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;border:0;border-radius:10px;background:var(--granat);color:#fff;font:inherit;font-weight:700;line-height:1.3;padding:16px 26px;text-decoration:none;cursor:pointer;overflow-wrap:anywhere}
+.btn:hover{background:var(--niebieski)}
+.btn-zolty{background:var(--zolty);color:var(--granat)}
+.btn-zolty:hover{background:#fff}
+.btn-obrys{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn-obrys:hover{background:var(--granat);color:#fff}
+.dla-firmy .btn-obrys:hover{background:#fff;color:var(--granat)}
+
+.naglowek{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 32px;padding-top:22px;padding-bottom:14px}
+.logo{display:block;padding:6px 0}
+.logo img{width:clamp(220px,22vw,300px)}
+.naglowek nav{display:flex;flex-wrap:wrap;gap:0 26px;font-weight:600}
+.naglowek nav a{color:inherit;padding:10px 0;text-decoration:none}
+.naglowek nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
+
+.start{position:relative;overflow:hidden;margin-top:-90px;padding-top:90px}
+.start .wrap{position:relative;padding-top:clamp(36px,6vw,96px);padding-bottom:clamp(56px,7vw,104px)}
+.gmina{position:absolute;right:clamp(20px,calc(50vw - 640px),50vw);top:74px;width:min(430px,31vw);height:auto}
+.szukaj{margin-top:clamp(32px,5vw,72px);display:grid;gap:32px clamp(32px,5vw,80px)}
+.potrzeby{display:grid;gap:8px;align-content:start}
+.potrzeby a{display:block;padding:15px 22px;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 2px var(--granat);color:inherit;font-size:clamp(19px,1.7vw,23px);font-weight:700;line-height:1.25;text-decoration:none}
+.potrzeby a:hover{background:var(--jasny)}
+.potrzeby a[aria-current]{background:var(--granat);color:#fff}
+.gotowe .wyniki h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.wyniki section+section{margin-top:40px}
+.gotowe .wyniki section{margin:0;padding:8px clamp(20px,2.5vw,36px)}
+.miejsca li{display:grid;grid-template-columns:24px 1fr;gap:18px;padding:24px 0 16px}
+.miejsca li+li{border-top:1px solid var(--linia)}
+.miejsca h3{font-size:clamp(22px,2vw,28px)}
+.pin{width:24px;fill:var(--zolty);margin-top:1px}
+
+.dwa{display:grid}
+.dwa section{padding:clamp(56px,7vw,104px) clamp(20px,5vw,80px)}
+.dwa section>div{max-width:560px;display:grid;gap:24px;align-content:start}
+.dwa h2{font-size:clamp(32px,3.6vw,50px)}
+.dla-ciebie{background:var(--zolty)}
+.dla-ciebie a{color:inherit}
+.dla-firmy{background:var(--granat);color:#fff}
+.dla-firmy :focus-visible{outline-color:#fff}
+.dla-ciebie :focus-visible{outline-color:var(--granat)}
+.zapis label{display:block;font-weight:700;margin-bottom:8px}
+.pole{display:flex;flex-wrap:wrap;gap:10px}
+.pole input{flex:1 1 220px;min-width:0;border:2px solid var(--granat);border-radius:10px;background:#fff;color:inherit;font:inherit;padding:13px 16px}
+.dla-ciebie .btn:hover{background:#fff;color:var(--granat)}
+.wynik{font-weight:700}
+.wynik:not(:empty){margin-top:12px}
+.drobne{font-size:16px;line-height:1.5;margin-top:14px}
+
+.trasy{margin-top:clamp(28px,4vw,52px);display:flex;flex-wrap:wrap;gap:clamp(44px,5vw,72px) 40px}
+.trasa{flex:var(--p) 1 calc(var(--p)*360px);min-width:0;display:grid;gap:20px;align-content:start}
+.mapka img{width:100%;border-radius:10px}
+.km{font-size:clamp(44px,4.6vw,64px);font-weight:800;line-height:1;letter-spacing:-.03em;color:var(--niebieski);margin-bottom:12px}
+.trasa h3{margin-bottom:8px}
+.trasa .linki{margin-top:6px}
+.trasa-szeroka{flex-basis:100%}
+
+.kolumny{display:grid;gap:48px clamp(40px,6vw,88px)}
+.kolumny h3{font-size:clamp(24px,2.2vw,30px);margin-bottom:10px}
+.kolumny p+p{margin-top:10px}
+#zajecia .kolumny{margin-top:clamp(28px,4vw,48px)}
+.osoba{display:grid;grid-template-columns:clamp(100px,14vw,200px) 1fr;gap:24px;align-items:start}
+.osoba img{border-radius:10px;width:100%}
+.osoba h2{font-size:clamp(24px,2.4vw,34px);margin-bottom:10px}
+
+.oferta{display:grid;gap:40px clamp(40px,6vw,96px)}
+.oferta-wstep{display:grid;gap:22px;align-content:start}
+.cennik{border-top:2px solid var(--granat)}
+.cennik details{border-bottom:1px solid var(--linia)}
+.cennik summary{display:grid;grid-template-columns:1fr 20px;gap:2px 16px;align-items:center;padding:18px 0;cursor:pointer;list-style:none}
+.cennik summary::-webkit-details-marker{display:none}
+.cennik summary::after{content:"";width:11px;height:11px;border:solid var(--niebieski);border-width:0 3px 3px 0;transform:rotate(45deg);margin:-6px 0 0 4px;grid-column:2;grid-row:1/3}
+.cennik details[open] summary::after{transform:rotate(225deg);margin-top:6px}
+.o-nazwa{font-size:21px;font-weight:700;line-height:1.25;grid-column:1}
+.o-cena{grid-column:1}
+.o-cena b{font-size:19px;white-space:nowrap}
+.o-cena small{font-size:16px}
+.cennik ul{padding:0 0 22px 20px;list-style:disc;display:grid;gap:6px 36px}
+
+.stopka{background:var(--granat);color:#fff;font-size:16px}
+.stopka .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px 48px;padding-top:48px;padding-bottom:48px}
+.stopka img{margin-bottom:14px}
+.stopka a{color:#fff}
+.stopka p{line-height:1.75}
+.stopka :focus-visible{outline-color:#fff}
+
+.tekst{max-width:900px;padding-top:40px;padding-bottom:96px}
+.tekst h1{font-size:clamp(34px,5vw,56px)}
+.tekst h2{font-size:26px;margin:36px 0 8px;letter-spacing:-.01em}
+.tekst p+p{margin-top:12px}
+
+@media (min-width:760px){
+.kolumny{grid-template-columns:1fr 1fr}
+.cennik ul{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+.szukaj{grid-template-columns:minmax(280px,360px) 1fr}
+.dwa{grid-template-columns:1fr 1fr}
+.dla-ciebie{padding-left:calc(max(0px,(100vw - 1360px)/2) + clamp(20px,5vw,80px))!important}
+.dla-firmy{padding-left:clamp(40px,5vw,80px)!important}
+.trasa-szeroka{grid-template-columns:2.2fr 1fr;align-items:center;gap:40px}
+.oferta{grid-template-columns:minmax(300px,5fr) 7fr}
+.oferta-wstep{position:sticky;top:40px;align-self:start}
+}
+@media (max-width:759px){
+.start{margin-top:-130px;padding-top:130px}
+.gmina{width:58vw;right:-14vw;top:104px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
