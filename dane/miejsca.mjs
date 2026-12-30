@@ -45,8 +45,8 @@ export const potrzeby = [
           lista: ["mokra karma i przysmaki", "smycze i obroże", "legowiska i transportery", "sianko, trociny i żwirek", "karmy i klatki dla gryzoni i ptaków", "pokarmy dla rybek", "zabawki, kosmetyki i szczotki"] },
       ] },
       { nazwa: "Do picia", miejsca: [
-        { nazwa: "Kombuczka", opis: "Lokalna, domowa kombucha: napój z fermentowanej herbaty, robiony w małych partiach.", adres: "Kościelna 2", mapaNazwa: "Zoologiczny Komprachcice", adresTekst: "Odbiór: Kościelna 2", strona: "kombuczka.pl", glowna: true, zdjecie: "kombuczka.webp", alt: "Butelki Kombuczki",
-          wiecej: ["Jako punkt odbioru możesz wybrać sklep Zoologiczny Komprachcice przy Kościelnej 2.", "Kombucha jest niepasteryzowana, więc trzymaj ją w lodówce. Zawiera do 0,5% alkoholu. Na stronie Kombuczki sprawdzisz, kiedy będzie kolejna partia."] },
+        { nazwa: "Kombuczka", opis: "Pełnowartościowa domowa kombucha, produkowana lokalnie w małych partiach.", adres: "Kościelna 2", mapaNazwa: "Zoologiczny Komprachcice", adresTekst: "Odbiór: Kościelna 2", strona: "kombuczka.pl", glowna: true, zdjecie: "kombuczka.webp", alt: "Butelki Kombuczki",
+          wiecej: ["Jako punkt odbioru możesz wybrać sklep Zoologiczny Komprachcice przy Kościelnej 2.", "To niepasteryzowany napój z fermentowanej herbaty, więc trzymaj go w lodówce. Zawiera do 0,5% alkoholu. Na stronie Kombuczki sprawdzisz, kiedy będzie kolejna partia."] },
       ] },
     ] },
   { id: "urzad-i-sprawy", nazwa: "Załatwisz sprawę", przycisk: "Wszystkie sprawy i godziny", h1: "Urząd, poczta i wywóz śmieci w Komprachcicach",
