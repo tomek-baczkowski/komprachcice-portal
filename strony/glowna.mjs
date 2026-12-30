@@ -58,9 +58,8 @@ ${zajecia}
 <p class="uwaga">Ceny są końcowe i na wszystko dostajesz fakturę. Teksty i zdjęcia są Twoje, a stronę możesz zabrać na własną domenę. Z usług miesięcznych rezygnujesz z miesięcznym wyprzedzeniem. Jeśli zapłacisz za rok i zrezygnujesz wcześniej, wykorzystane miesiące liczymy bez rabatu, a resztę zwracamy.</p></div>
 </section>
 
-<section class="jasne"><div class="wrap blok kolumny">
-<div class="osoba"><img src="img/tomek.webp" alt="Tomek" width="640" height="800" loading="lazy"><div><h2>Portal prowadzi Tomek</h2><p>Robi strony internetowe, reklamy i automatyzacje dla firm. Zadzwoń, jeśli chcesz coś dopisać albo poprawić.</p><p class="linki"><a href="https://tomekbaczkowski.pl">tomekbaczkowski.pl</a></p></div></div>
-<div class="osoba"><img src="img/kombuczka.webp" alt="Butelki Kombuczki" width="480" height="600" loading="lazy"><div><h2>Do picia polecamy Kombuczkę</h2><p>To nasza domowa kombucha. Co jest teraz dostępne i jak zamówić, sprawdzisz na jej stronie.</p><p class="linki"><a href="https://kombuczka.pl">kombuczka.pl</a></p></div></div>
+<section class="jasne"><div class="wrap blok">
+<div class="osoba autor"><img src="img/tomek.webp" alt="Tomek" width="640" height="800" loading="lazy"><div><h2>Portal prowadzi Tomek</h2><p class="duzy">Robi strony internetowe, reklamy i automatyzacje dla firm. Zadzwoń, jeśli chcesz coś dopisać albo poprawić.</p><p class="linki"><a href="https://tomekbaczkowski.pl">tomekbaczkowski.pl</a></p></div></div>
 </div></section>
 </main>`,
 });

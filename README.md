@@ -20,7 +20,7 @@ Brief i ustalenia: Notion → Komprachcice → Notatki i analizy → „Strona g
 |---|---|---|
 | `/zdrowie/` | Zadbasz o zdrowie | apteka, przychodnie, nocna opieka |
 | `/serwis-i-naprawy/` | Naprawisz | serwis rowerowy |
-| `/sklepy/` | Kupisz | sklep zoologiczny |
+| `/sklepy/` | Kupisz | sklep zoologiczny, Kombuczka z odbiorem w sklepie |
 | `/urzad-i-sprawy/` | Załatwisz sprawę | urząd, poczta, śmieci, woda, pomoc, policja, autobus, parafie |
 | `/szkoly-i-przedszkola/` | Nauczysz się i poczytasz | biblioteka, szkoły, przedszkola, żłobek |
 | `/co-robic-w-komprachcicach/` | Spędzisz czas | ośrodek kultury, OSiR, zajęcia, trasy rowerowe |

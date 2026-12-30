@@ -2,6 +2,7 @@
 // Pola działu: id (adres podstrony), nazwa (na liście), przycisk (na stronie głównej), h1, tytul (dla Google, gdy inny niż h1), wstep, opisSeo, grupy (tytuł + miejsca).
 // Pola miejsca: nazwa, opis (jedno zdanie), telefon, adres, wies (gdy nie Komprachcice), strona (bez https://),
 //   godziny (lista), wiecej (akapity, tylko na podstronie), lista (punkty, tylko na podstronie),
+//   zdjecie + alt (plik z src/img, tylko na podstronie), adresTekst i mapaNazwa (gdy adres to punkt odbioru w innej firmie),
 //   linki ([tekst, adres]), glowna: true = pokazuje się też na stronie głównej.
 // Dane i źródła: Notion, „Ważne miejsca i firmy w gminie Komprachcice” (odczyt 29.12.2026).
 export const potrzeby = [
@@ -33,15 +34,19 @@ export const potrzeby = [
           linki: [["Cennik napraw", "https://rowerowy.komprachcice.com/cennik/"]] },
       ] },
     ] },
-  { id: "sklepy", nazwa: "Kupisz", przycisk: "Zobacz, co kupisz", h1: "Sklepy w Komprachcicach", tytul: "Sklepy w Komprachcicach: sklep zoologiczny",
-    wstep: "Na początek zakupy dla zwierząt. Kolejne sklepy będziemy dopisywać.",
-    opisSeo: "Co kupisz w Komprachcicach: sklep zoologiczny przy Kościelnej 2, karmy, smycze, legowiska i żwirek z dowozem do około 15 km.",
+  { id: "sklepy", nazwa: "Kupisz", przycisk: "Zobacz, co kupisz", h1: "Sklepy w Komprachcicach", tytul: "Sklepy w Komprachcicach: sklep zoologiczny i kombucha",
+    wstep: "Na początek zakupy dla zwierząt i lokalna kombucha. Kolejne sklepy będziemy dopisywać.",
+    opisSeo: "Co kupisz w Komprachcicach: sklep zoologiczny przy Kościelnej 2, karmy, smycze, legowiska i żwirek z dowozem do około 15 km. Do tego lokalna kombucha z odbiorem na miejscu.",
     grupy: [
       { nazwa: "Dla zwierząt", miejsca: [
         { nazwa: "Zoologiczny Komprachcice", opis: "Karmy, smycze, legowiska i żwirek. Dowóz do około 15 km.", telefon: "77 464 61 01", adres: "Kościelna 2", strona: "zoologiczny.komprachcice.com", glowna: true,
           godziny: ["poniedziałek–piątek 9:00–16:00", "sobota 8:00–13:00"],
           wiecej: ["Sklep działa od 1989 roku. Znajdziesz tu rzeczy dla psa, kota, gryzoni, ptaków i rybek.", "Zakupy od 200 zł przywiozą za darmo, mniejsze za 50 zł."],
           lista: ["mokra karma i przysmaki", "smycze i obroże", "legowiska i transportery", "sianko, trociny i żwirek", "karmy i klatki dla gryzoni i ptaków", "pokarmy dla rybek", "zabawki, kosmetyki i szczotki"] },
+      ] },
+      { nazwa: "Do picia", miejsca: [
+        { nazwa: "Kombuczka", opis: "Lokalna, domowa kombucha: napój z fermentowanej herbaty, robiony w małych partiach.", adres: "Kościelna 2", mapaNazwa: "Zoologiczny Komprachcice", adresTekst: "Odbiór: Kościelna 2", strona: "kombuczka.pl", glowna: true, zdjecie: "kombuczka.webp", alt: "Butelki Kombuczki",
+          wiecej: ["Jako punkt odbioru możesz wybrać sklep Zoologiczny Komprachcice przy Kościelnej 2.", "Kombucha jest niepasteryzowana, więc trzymaj ją w lodówce. Zawiera do 0,5% alkoholu. Na stronie Kombuczki sprawdzisz, kiedy będzie kolejna partia."] },
       ] },
     ] },
   { id: "urzad-i-sprawy", nazwa: "Załatwisz sprawę", przycisk: "Wszystkie sprawy i godziny", h1: "Urząd, poczta i wywóz śmieci w Komprachcicach",

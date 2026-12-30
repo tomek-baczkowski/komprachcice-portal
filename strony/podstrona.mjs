@@ -18,7 +18,7 @@ const rysunki = {
 
 const miejsce = (m) => `<li class="wpis"><div class="wpis-opis"><h3>${esc(m.nazwa)}</h3>${m.opis ? `<p class="duzy">${esc(m.opis)}</p>` : ""}
 ${(m.wiecej || []).map((a) => `<p>${esc(a)}</p>`).join("")}${m.lista ? `<ul class="punkty">${m.lista.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>
-<div class="wpis-dane"><p class="linki">${linkiMiejsca(m)}${(m.linki || []).map(([t, u]) => `<a href="${esc(u)}">${esc(t)}</a>`).join("")}</p>${m.godziny ? `<ul class="godziny">${m.godziny.map((g) => `<li>${esc(g).replace(/\d+:\d\d–\d+:\d\d/g, (x) => `<span>${x}</span>`)}</li>`).join("")}</ul>` : ""}</div></li>`;
+<div class="wpis-dane">${m.zdjecie ? `<img src="../img/${m.zdjecie}" alt="${esc(m.alt)}" width="480" height="600" loading="lazy">` : ""}<p class="linki">${linkiMiejsca(m)}${(m.linki || []).map(([t, u]) => `<a href="${esc(u)}">${esc(t)}</a>`).join("")}</p>${m.godziny ? `<ul class="godziny">${m.godziny.map((g) => `<li>${esc(g).replace(/\d+:\d\d–\d+:\d\d/g, (x) => `<span>${x}</span>`)}</li>`).join("")}</ul>` : ""}</div></li>`;
 
 const grupa = (g) => `<section><h2>${esc(g.nazwa)}</h2><ul>${g.miejsca.map(miejsce).join("")}</ul></section>`;
 
